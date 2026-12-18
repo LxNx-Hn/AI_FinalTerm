@@ -1,5 +1,11 @@
 # CODE BLUE 보스전 PPO 강화학습
 
+컴퓨터게임 수업 과제로 직접 만든 2D 격자 액션 게임 CODE BLUE의 보스전에서, 사람과 같은 관측·조작 조건으로 보스를 처치하는 에이전트를 Unity ML-Agents PPO로 학습한 프로젝트입니다.
+
+> - **내 역할**: 단독 수행 (게임 환경 제작, 관측·행동·보상 설계, PPO 학습, 결과 분석과 발표 자료 작성)
+> - **대표 결과**: 100만 스텝 학습, 전체 892판 중 199판 클리어(22.3%), 마지막 100판 클리어율 80%
+> - **근거**: [`docs/rl_final/PPO_1M_CLEAR_FINAL_REPORT.md`](docs/rl_final/PPO_1M_CLEAR_FINAL_REPORT.md)
+
 ## 최종 산출물
 
 - 보고서: `docs/rl_final/PPO_1M_CLEAR_FINAL_REPORT.md`
@@ -15,8 +21,8 @@
 - 영상 1 초기 정책: `videos/01_initial_policy.mp4`
 - 영상 2 중기 규칙 학습: `videos/02_learning_progression.mp4`
 - 영상 3 중기 패턴 학습: `videos/03_mid_pattern_learning.mp4`
-- 영상 4 후기 2 3 페이즈 패턴 노출: `videos/04_late_phase23_patterns.mp4`
-- 영상 5 후기 꼼수성 클리어: `videos/05_late_clever_clear.mp4`
+- 영상 4 후기 2·3페이즈 패턴 대응: `videos/04_late_phase23_patterns.mp4`
+- 영상 5 후기 클리어 (보스 패턴의 빈틈을 이용한 공략): `videos/05_late_clever_clear.mp4`
 
 ## 기준 결과
 
@@ -28,10 +34,10 @@
 - boss_dead: `199회`
 - 전체 클리어율: `22.3%`
 - 최근 100 episode 클리어율: `80%`
-- 무결성 leak: `0`
+- 관측 정보 누출(leak) 검사: `0`건
 
-## repo 정리 기준
+## 저장소 구성
 
-- 최종 제출 문서는 `docs/rl_final`에만 보관
-- 내부 작업 문서와 중간 진단 문서는 repo에서 제외
-- 최종 발표 영상은 영상 1부터 영상 5까지 위 5개 경로만 사용
+- 최종 제출 문서: `docs/rl_final`
+- 발표 영상: 위 5개 파일
+- 중간 작업 문서와 진단 기록은 저장소에 포함하지 않음
