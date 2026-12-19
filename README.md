@@ -41,3 +41,8 @@
 - 최종 제출 문서: `docs/rl_final`
 - 발표 영상: 위 5개 파일
 - 중간 작업 문서와 진단 기록은 저장소에 포함하지 않음
+- 학습 설정: `ml-agents-config/`, 실행 스크립트: `scripts/`
+- 에이전트·보상·관측 코드: `unity_project/Assets/Project/Scripts/RL/`
+- 학습된 모델: `unity_project/Assets/Project/RLModels/`
+
+게임 본체(아트, 사운드, 보스·스테이지 코드)는 외부 에셋 라이선스 때문에 공개하지 않습니다. 이 저장소만으로는 Unity 학습 환경을 다시 빌드할 수 없습니다.
