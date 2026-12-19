@@ -18,6 +18,13 @@
 
 ## 발표 영상
 
+YouTube에서 바로 볼 수 있습니다.
+
+- [에이전트 플레이: 학습 단계별 변화](https://youtu.be/Z8J5FgpiIC8) (0:20 100K, 1:03 300K, 2:21 500K, 3:43 1M, 4:33 부록)
+- [사람 플레이](https://youtu.be/coZqrOBU-jg)
+
+저장소에 있는 원본 파일:
+
 - 영상 1 초기 정책: `videos/01_initial_policy.mp4`
 - 영상 2 중기 규칙 학습: `videos/02_learning_progression.mp4`
 - 영상 3 중기 패턴 학습: `videos/03_mid_pattern_learning.mp4`
@@ -44,5 +51,6 @@
 - 학습 설정: `ml-agents-config/`, 실행 스크립트: `scripts/`
 - 에이전트·보상·관측 코드: `unity_project/Assets/Project/Scripts/RL/`
 - 학습된 모델: `unity_project/Assets/Project/RLModels/`
+- 학습 단계별 체크포인트(100K·500K·1M): `models/checkpoints/`
 
 게임 본체(아트, 사운드, 보스·스테이지 코드)는 외부 에셋 라이선스 때문에 공개하지 않습니다. 이 저장소만으로는 Unity 학습 환경을 다시 빌드할 수 없습니다.
